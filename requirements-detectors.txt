@@ -1,0 +1,7 @@
+# For code/score_audio.py and detectors/. Tested with Python 3.10 and these versions.
+torch==2.11.0
+torchaudio==2.11.0
+transformers==5.16.0
+safetensors==0.8.0
+librosa==0.11.0
+numpy==2.2.6
